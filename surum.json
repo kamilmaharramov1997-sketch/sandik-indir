@@ -1,12 +1,14 @@
 {
-  "kod": 2,
-  "ad": "1.1.0",
-  "apk": "https://raw.githubusercontent.com/kamilmaharramov1997-sketch/sandik-indir/main/Sandik-1.1.0.apk",
-  "ozet": "8216ee01fc91cba1c4826d3c75be738b0a2d71e7166705c54294468d179d0d45",
-  "boyut": 52608077,
+  "kod": 3,
+  "ad": "1.2.0",
+  "apk": "https://raw.githubusercontent.com/kamilmaharramov1997-sketch/sandik-indir/main/Sandik-1.2.0.apk",
+  "ozet": "3c8120e6052bf970796d675d940191f4e208e5874026ac09555b92b48cc75e7d",
+  "boyut": 53209282,
   "yenilikler": [
-    "Sandık yazısı ve ikonlar düzeltildi, büyütüldü",
-    "Kartlar genişledi, kopyalayınca ikon tike dönüşüyor",
-    "Drive bağlanamazsa sebebini yazıyor"
+    "Ana ekrana hesap listesi ve şifre üretici widget'ları",
+    "Metinden içe aktarma: notundaki şifreleri toplu ekle",
+    "Basılı tutup sürükleyerek sıralama",
+    "Aynı ya da benzeyen şifre uyarısı",
+    "Tablet yan tutulunca liste ve kayıt yan yana"
   ]
 }
