@@ -1,0 +1,12 @@
+{
+  "kod": 2,
+  "ad": "1.1.0",
+  "apk": "https://raw.githubusercontent.com/kamilmaharramov1997-sketch/sandik-indir/main/Sandik-1.1.0.apk",
+  "ozet": "8216ee01fc91cba1c4826d3c75be738b0a2d71e7166705c54294468d179d0d45",
+  "boyut": 52608077,
+  "yenilikler": [
+    "Sandık yazısı ve ikonlar düzeltildi, büyütüldü",
+    "Kartlar genişledi, kopyalayınca ikon tike dönüşüyor",
+    "Drive bağlanamazsa sebebini yazıyor"
+  ]
+}
