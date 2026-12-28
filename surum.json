@@ -1,14 +1,12 @@
 {
-  "kod": 5,
-  "ad": "1.4.0",
-  "apk": "https://raw.githubusercontent.com/kamilmaharramov1997-sketch/sandik-indir/main/Sandik-1.4.0.apk",
-  "ozet": "767840ef434cd339d39092b864441262f20e469a94e1eafafb605b215b5af278",
-  "boyut": 54498413,
+  "kod": 6,
+  "ad": "1.4.1",
+  "apk": "https://raw.githubusercontent.com/kamilmaharramov1997-sketch/sandik-indir/main/Sandik-1.4.1.apk",
+  "ozet": "ca4f0ce3b85766a2cec3f1bccb092f0e52e639274c6d509c6c3ac4ed071c3318",
+  "boyut": 54502089,
   "yenilikler": [
-    "Widget'ta filtre: hesap, banka, kart, adres ve kategorilerin",
-    "IBAN, kart numarası ve adres widget'tan parmak iziyle kopyalanır",
-    "Açılış ekranında Antispectra yazısı",
-    "Ayarlar'da Hakkında: gizlilik, şartlar ve lisanslar",
-    "Notları içe aktarma daha doğru ayırır"
+    "Dokunuşlara daha çabuk yanıt",
+    "Sekmeler, şifre gösterme ve kaydetme hızlandı",
+    "Sayfalar daha çabuk açılır"
   ]
 }
