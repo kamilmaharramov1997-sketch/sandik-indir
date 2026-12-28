@@ -1,12 +1,11 @@
 {
-  "kod": 6,
-  "ad": "1.4.1",
-  "apk": "https://raw.githubusercontent.com/kamilmaharramov1997-sketch/sandik-indir/main/Sandik-1.4.1.apk",
-  "ozet": "ca4f0ce3b85766a2cec3f1bccb092f0e52e639274c6d509c6c3ac4ed071c3318",
-  "boyut": 54502089,
+  "kod": 7,
+  "ad": "1.5.0",
+  "apk": "https://raw.githubusercontent.com/kamilmaharramov1997-sketch/sandik-indir/main/Sandik-1.5.0.apk",
+  "ozet": "a26671c11293c750833cf9d56b438afb3a4485a838ab3e2c60a06ae6ba9aa6d2",
+  "boyut": 54508801,
   "yenilikler": [
-    "Dokunuşlara daha çabuk yanıt",
-    "Sekmeler, şifre gösterme ve kaydetme hızlandı",
-    "Sayfalar daha çabuk açılır"
+    "Hesaplara isteğe bağlı ID eklenir, ayrı kopyalanır",
+    "Drive yedeği Ayarlar'dan silinebilir: ana parola ya da parmak iziyle"
   ]
 }
