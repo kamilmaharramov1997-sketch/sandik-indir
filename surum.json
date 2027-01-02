@@ -1,11 +1,12 @@
 {
-  "kod": 8,
-  "ad": "1.5.1",
-  "apk": "https://raw.githubusercontent.com/kamilmaharramov1997-sketch/sandik-indir/main/Sandik-1.5.1.apk",
-  "ozet": "3e8b52fb1de8828ffdf0c214381d47aeda6f4301855e516272ff13aeca7abfaa",
-  "boyut": 54511501,
+  "kod": 9,
+  "ad": "1.6.0",
+  "apk": "https://raw.githubusercontent.com/kamilmaharramov1997-sketch/sandik-indir/main/Sandik-1.6.0.apk",
+  "ozet": "766e30436287c3c24c0e85d11023383a44b39763c967a5c8628347ca7936e8ff",
+  "boyut": 54522741,
   "yenilikler": [
-    "IBAN tek dokunuşla yapıştırılır",
-    "Kopyalanan yazının içinden yalnız IBAN alınır, yabancı IBAN tanınır"
+    "Sekmeler arasında sağa sola kaydırarak geçilir",
+    "Her sekme kaldığın yerde durur",
+    "Sekme değiştirme hızlandı"
   ]
 }
