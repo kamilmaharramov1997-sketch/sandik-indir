@@ -1,11 +1,11 @@
 {
-  "kod": 7,
-  "ad": "1.5.0",
-  "apk": "https://raw.githubusercontent.com/kamilmaharramov1997-sketch/sandik-indir/main/Sandik-1.5.0.apk",
-  "ozet": "a26671c11293c750833cf9d56b438afb3a4485a838ab3e2c60a06ae6ba9aa6d2",
-  "boyut": 54508801,
+  "kod": 8,
+  "ad": "1.5.1",
+  "apk": "https://raw.githubusercontent.com/kamilmaharramov1997-sketch/sandik-indir/main/Sandik-1.5.1.apk",
+  "ozet": "3e8b52fb1de8828ffdf0c214381d47aeda6f4301855e516272ff13aeca7abfaa",
+  "boyut": 54511501,
   "yenilikler": [
-    "Hesaplara isteğe bağlı ID eklenir, ayrı kopyalanır",
-    "Drive yedeği Ayarlar'dan silinebilir: ana parola ya da parmak iziyle"
+    "IBAN tek dokunuşla yapıştırılır",
+    "Kopyalanan yazının içinden yalnız IBAN alınır, yabancı IBAN tanınır"
   ]
 }
